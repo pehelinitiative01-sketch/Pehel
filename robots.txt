@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://pehel.pages.dev/sitemap.xml
